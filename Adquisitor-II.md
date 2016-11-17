@@ -12,11 +12,11 @@ Relevant pictures
 Development Kit used
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000758.JPG)
 
-Last prototype:
+Last PCB prototype:
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/placa.JPG)
 
 Low power generator assessed:
-![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/aerogenerador%20similar%20al%20de%20la%20utn.gif)
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000496.JPG)
 
 Anemometer sensor:
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000167.JPG)
@@ -27,3 +27,6 @@ Deployment:
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000460.JPG)
 
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000467.JPG)
+
+Concept:
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/El%20futuro.jpg)
