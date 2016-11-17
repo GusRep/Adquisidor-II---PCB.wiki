@@ -5,3 +5,25 @@ The aim of the project is to quantify the activity and efficiency of a wind gene
 A key feature of the system consist in the fact that all collected data are registered into a SD card, in order to simplifying the data collection procedure for the farmers/technicians.
 
 A future development will include a GSM modem to perform telemetry and data collection remotely, however the actual system will continue be used in remote areas where not cellphone network is available.
+
+Relevant pictures
+-----------------
+
+Development Kit used
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000758.JPG)
+
+Last prototype:
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/placa.JPG)
+
+Low power generator assessed:
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/aerogenerador%20similar%20al%20de%20la%20utn.gif)
+
+Anemometer sensor:
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000167.JPG)
+
+Deployment:
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/DSC06804.JPG) 
+
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000460.JPG)
+
+![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000467.JPG)
