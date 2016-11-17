@@ -6,7 +6,9 @@ The aim of the project is to:
 
 2.  Establish the efficiency of different low power wind generators among different real condition scenarios (taking in account the local effects).
 
-3.  Capitalize on the field experience to define the most suitable tower and wind generator features, according with the local wind activity of the place. 
+3.  Capitalize on the field experience to define the most suitable tower and wind generator features, according with the local wind activity of the place.
+
+4.  Transfer of technology to the local wind power generator industry and renewable energy cooperatives.
 
 
 Adquisidor II was conceived as stand alone system. It have the intelligence to decides the right moment to starting the data acquisition and to finishing it, consequently saving energy and memory. Additionally, it is able to modify the sampling rate according to the wind activity, ensuring proper temporal resolution for research (enabling different signal processing analysis like: FFT, Wavelet Transform, etc.).
@@ -18,19 +20,19 @@ A future development will include a GSM modem to perform telemetry and data coll
 Relevant pictures
 -----------------
 
-Development Kit used:
+Development Kit used (Silicon Laboratories C8051F340-TB):
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000758.JPG)
 
 Last PCB prototype:
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/placa.JPG)
 
-Low power generator assessed:
+Low power generator assessed (AIR-X's < 0.3KVA):
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000496.JPG)
 
-Anemometer sensor:
+Anemometer sensor (Davis Instruments - Product Numbers: 7911 & 7914):
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000167.JPG)
 
-Deployment:
+Deployment (Campus UTN):
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/DSC06804.JPG) 
 
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000460.JPG)
