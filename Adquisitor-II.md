@@ -9,7 +9,7 @@ A future development will include a GSM modem to perform telemetry and data coll
 Relevant pictures
 -----------------
 
-Development Kit used
+Development Kit used:
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000758.JPG)
 
 Last PCB prototype:
@@ -29,4 +29,5 @@ Deployment:
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000467.JPG)
 
 Rural monitoring concept:
+-------------------------
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/El%20futuro.jpg)
