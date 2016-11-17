@@ -10,6 +10,8 @@ The aim of the project is to:
 
 4.  Transfer of technology to the local wind power generator industry and renewable energy cooperatives.
 
+System features
+---------------
 
 Adquisidor II was conceived as stand alone system. It have the intelligence to decides the right moment to starting the data acquisition and to finishing it, consequently saving energy and memory. Additionally, it is able to modify the sampling rate according to the wind activity, ensuring proper temporal resolution for research (enabling different signal processing analysis like: FFT, Wavelet Transform, etc.).
 
