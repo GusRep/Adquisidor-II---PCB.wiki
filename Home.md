@@ -1,6 +1,6 @@
 Welcome to the "Adquisidor II" wiki !
 
-Project realized for Wind Power group of the "Universidad Tecnológica Nacional - Buenos Aires".
+Wind Power group of the "Universidad Tecnológica Nacional - Buenos Aires".
 
 
 Please see the different sections.
