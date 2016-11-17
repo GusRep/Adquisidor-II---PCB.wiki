@@ -28,5 +28,5 @@ Deployment:
 
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000467.JPG)
 
-Concept:
+Rural monitoring concept:
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/El%20futuro.jpg)
