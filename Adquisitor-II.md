@@ -2,11 +2,11 @@ The "Adquisidor II" is a system that comprises an electrical power meter, anemom
 
 The aim of the project is to:
 
-1.  quantify the wind activity during a year in different locations (rural and urban) for the installation of a aeolian energy. 
+1.  Quantify the wind activity during a year in different locations (rural and urban) for the installation of a aeolian energy. 
 
-2.  establish the efficiency of different low power wind generators among different real condition scenarios (taking in account the local effects on the place).
+2.  Establish the efficiency of different low power wind generators among different real condition scenarios (taking in account the local effects).
 
-3.  capitalize on the field experience to define the proper wind generator features according with the local wind activity of the place. 
+3.  Capitalize on the field experience to define the most suitable tower and wind generator features, according with the local wind activity of the place. 
 
 
 The system was conceived as stand alone, making the decisions of when start the acquisition and when stop it. Additionally, is able to modify the sampling rate according to the wind activity.
