@@ -8,7 +8,7 @@ The aim of the project is to:
 
 3.  Capitalize on the field experience to define the most suitable tower and wind generator features, according with the local wind activity of the place.
 
-4.  Transfer of technology to the local wind power generator industry and renewable energy cooperatives.
+4.  Transfer of technology to the local wind power industry and renewable energy cooperatives.
 
 System features
 ---------------
