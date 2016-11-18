@@ -15,7 +15,7 @@ System features
 
 Adquisidor II was conceived as stand alone system. It have the intelligence to decides the right moment to starting the data acquisition and to finishing it, consequently saving energy and memory. Additionally, it is able to modify the sampling rate according to the wind activity, ensuring proper temporal resolution for research (enabling different signal processing analysis like: FFT, Wavelet Transform, etc.)
 
-A key feature of the system consist in the fact that all collected data are registered into a SD card, in order to simplifying the data collection procedure for the farmers/technicians.
+A key feature of the system consist in the fact that all collected data are registered into a SD card, in order to simplifying the data collection procedure for farmers/technicians.
 
 A future development will include a GSM modem to perform telemetry and data collection remotely, however the actual system will continue be used in remote areas where not cellphone network is available.
 
