@@ -17,7 +17,7 @@ Adquisidor II was conceived as stand alone system. It have the intelligence to d
 
 A key feature of the system consist in the fact that all collected data are registered into a SD card, in order to simplifying the data collection procedure for farmers/technicians.
 
-A future development will include a GSM modem to perform telemetry and data collection remotely, however the actual system will continue be used in remote areas where not cellphone network is available.
+A future development will include a GSM modem to perform telemetry and data collection remotely, however the actual system will continue to be used in remote areas where no cellphone network is available.
 
 Relevant pictures
 -----------------
