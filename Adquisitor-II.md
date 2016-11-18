@@ -25,7 +25,7 @@ Relevant pictures
 Development Kit used (Silicon Laboratories C8051F340-TB):
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/IM000758.JPG)
 
-Last PCB prototype:
+Last PCB prototype (REV.4):
 ![](https://github.com/GusRep/Adquisidor-II---PCB/blob/master/placa.JPG)
 
 Low power generator assessed (AIR-X's < 0.3KVA):
