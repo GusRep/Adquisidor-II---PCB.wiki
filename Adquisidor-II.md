@@ -1,6 +1,6 @@
-The "Adquisidor II" is a system that comprises an electrical power meter, anemometer, datalogger, and a battery. This project is a continuation of a former project called "Adquisidor", which performed wind measurements on the UTN campus for several years in order to analyze the wind behavior on the place.
+The "Adquisidor II" is a system that comprises an electrical power meter, anemometer, datalogger, and a battery. This system is a continuation of a former system called "Adquisidor", which performed wind measurements on the UTN campus for several years in order to analyze the wind behavior on the place.
 
-The aim of the project is to:
+The aim of the actual project is to:
 
 1.  Design and deploy a functional prototype in the UTN campus as a technological demonstrator and enabling the establishement of ah-hoc data analysis tools.
 
